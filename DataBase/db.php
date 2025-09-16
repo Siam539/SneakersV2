@@ -1,6 +1,6 @@
 <?php
 define('DB_USER', "root");
-define('DB_PASSWORD', "SK@0808.sk");
+define('DB_PASSWORD', "Super");
 //DB connection...
 try {
 
